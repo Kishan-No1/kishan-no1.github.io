@@ -47,6 +47,20 @@
       <p class="page-intro">I care about whether a model works on the data it will actually meet, and about how people decide when to trust one.</p>
 
       <section>
+        <div class="entry with-thumb" id="pxrd-preprint">
+          <a class="thumb" href="https://doi.org/10.26434/chemrxiv.15013534/v1"><img src="/assets/img/jac-preprint.jpg" width="240" height="310" alt="First page of the preprint: Physics-informed augmentation improves space-group classification of measured powder diffraction patterns"></a>
+          <div>
+          <h3>Physics-informed augmentation improves space-group classification of measured powder diffraction patterns</h3>
+          <p class="meta">Kishan Paschapur · ChemRxiv preprint, Dec 2026 · submitted to the Journal of Applied Crystallography</p>
+          <p><span class="label">The question.</span> Does the ONCON result hold up on a large, independent set of real measurements, with the comparison fixed in advance?</p>
+          <p><span class="label">Approach.</span> I published the hypotheses, data rules and analysis code before downloading any measured pattern, then scored two model types, each trained with and without augmentation, once on 1,104 measured patterns from opXRD and RRUFF.</p>
+          <p class="callout">Top-5 space-group accuracy on measured patterns: 37.4% → 50.5%</p>
+          <ul class="links">
+            <li><a href="https://doi.org/10.26434/chemrxiv.15013534/v1">Preprint (doi:10.26434/chemrxiv.15013534/v1)</a></li>
+          </ul>
+          </div>
+        </div>
+
         <div class="entry with-thumb" id="pxrd">
           <a class="thumb" href="https://github.com/Kishan-No1/pxrd-physics-augmentation"><img src="/assets/img/pxrd-paper.jpg" width="240" height="310" alt="First page of the paper: A Controlled Analysis of Physics-Informed Augmentation for Powder X-Ray Diffraction Classification"></a>
           <div>
@@ -61,19 +75,6 @@
             <li class="soon">Paper (IEEE Xplore, coming soon)</li>
           </ul>
           </div>
-        </div>
-
-        <div class="entry" id="pxrd-preprint">
-          <h3>Physics-informed augmentation improves space-group classification of measured powder diffraction patterns</h3>
-          <p class="meta">Kishan Paschapur · ChemRxiv preprint · Dec 2026</p>
-          <p>The journal follow-up to the ONCON paper, submitted to the Journal of Applied Crystallography. Not yet peer reviewed.</p>
-          <p><span class="label">The question.</span> Neural networks trained on powder patterns calculated from crystal structures often lose accuracy on measured patterns. Physics-informed augmentation, which adds instrumental and sample effects to the simulations, is a common remedy, but its benefit has rarely been tested on a large, independent set of measured data with the comparison fixed in advance.</p>
-          <p><span class="label">Approach.</span> A Swin Transformer and a one-dimensional convolutional network were trained on patterns simulated from Crystallography Open Database structures, each with and without augmentation over five training seeds, together with five-seed ablations that each remove one effect. The hypotheses, the rules for assembling the measured cohort and the analysis code were made public before any measured pattern was downloaded, and the hashes of all 55 models before any pattern was scored. The models were then scored once, without access to the labels, on 1&#8239;104 measured patterns from the opXRD and RRUFF collections, one per structure cluster.</p>
-          <p class="callout">Top-5 space-group accuracy on measured patterns: 37.4% → 50.5%</p>
-          <p><span class="label">Results.</span> Augmentation raised top-5 space-group accuracy by +13.1 percentage points (95% interval +10.9 to +15.2; p &lt; 0.001; 50.5% versus 37.4%), which the registered criteria classify as supported. For the 327 patterns with no formula-and-space-group match in the training data, the gain was +22.0 points (+17.2 to +26.7). Removing peak broadening from the augmentation lowered accuracy by 8.6 points and removing the background by 9.0 points, and for the one-dimensional network augmentation raised accuracy by +28.5 points; all three results are supported. In further, unregistered analyses, models trained on clean simulations assigned the triclinic group P&#8239;1̄ to 64% of the measured patterns (true share 10%), a failure that background in training removed. The gain reached +23.4 points on the 219 patterns whose structure type, judged by anonymized formula and space group, has no training match. Physics-informed augmentation measurably improved transfer from simulated to measured powder patterns for both architectures tested.</p>
-          <ul class="links">
-            <li><a href="https://doi.org/10.26434/chemrxiv.15013534/v1">Preprint (doi:10.26434/chemrxiv.15013534/v1)</a></li>
-          </ul>
         </div>
 
         <div class="entry with-thumb" id="trust">
